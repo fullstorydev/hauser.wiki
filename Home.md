@@ -1,6 +1,6 @@
 ## SQL recipes for analyzing FullStory Data Export data
 
-* The Basics: [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
+* [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
 
 ## Further reading
 
