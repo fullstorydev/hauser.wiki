@@ -1,6 +1,6 @@
 ## SQL recipes for analyzing FullStory Data Export data
 
-* The Basics: 
+* The Basics: [Basic Recipes]
 
 ## Further reading
 
