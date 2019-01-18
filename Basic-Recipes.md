@@ -11,7 +11,7 @@ from
 from fsexport 
 group by sessionid, userid)
 ```
-![image](https://user-images.githubusercontent.com/45576380/50705505-0b40a400-1029-11e9-8c74-4b489abbe0d4.png)
+![image](https://user-images.githubusercontent.com/45576380/51409263-52ea2400-1b2f-11e9-856f-54308b7b4e60.png)
 
 ## Most active sessions
 You can find session activity (the number of events generated per session) by counting the aggregated rows once they are grouped by `sessionid` and `userid`. 
