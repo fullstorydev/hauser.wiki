@@ -14,7 +14,9 @@ group by sessionid, userid)
 ![image](https://user-images.githubusercontent.com/45576380/50705505-0b40a400-1029-11e9-8c74-4b489abbe0d4.png)
 
 ## Most active sessions
-You can construct session replay URLs following the pattern in this example. You can find `your org id` by going to the javascript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';` 
+You can find session activity (the number of events generated per session) by counting the aggregated rows once they are grouped by `sessionid` and `userid`. 
+
+This example also demonstrates how you can construct FullStory session replay URLs. You can find `your org id` by going to the javascript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';` 
 ```sql
 select count(sessionid) as "events per session",
 'https://app.fullstory.com/ui/'||'your org id'||'/session/'||userid||':'||sessionid as "session replay URL"
