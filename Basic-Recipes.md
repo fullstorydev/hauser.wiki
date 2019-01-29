@@ -54,6 +54,7 @@ order by "sessions per user" desc
 <img src="https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png" width=75% />
 
 ## Sessions per page
+You can discover the top pages visited by your users by grouping on `pageurl` and then average sessions per user for each page.
 ```sql
 select pageurl, 
 count(distinct userid) as "unique users", 
