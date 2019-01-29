@@ -5,7 +5,7 @@ Keep two things in mind when analyzing your Data Export data:
 
 All SQL examples are written in Postgres SQL.
 
-## Total session count
+## Individual session count
 ```sql
 select count(*) as "total recorded session count for your org"
 from 
