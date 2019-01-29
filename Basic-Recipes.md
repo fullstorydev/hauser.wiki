@@ -41,7 +41,7 @@ order by "session length (minutes)" desc
 ```
 ![image](https://user-images.githubusercontent.com/45576380/50705875-295ad400-102a-11e9-9e5a-a79b9159b26a.png)
 
-## Sessions per user
+## Top users
 Grouping on `userid` and counting `distinct sessionid` will provide the number of sessions for each user. You can use this to discover your most active users.
 ```sql
 select userid as "user id", 
@@ -53,7 +53,7 @@ order by "sessions per user" desc
 ```
 <img src="https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png" width=75% />
 
-## Sessions per page
+## Top pages
 You can discover the top pages visited by your users by grouping on `pageurl` and then calculating the average sessions per user for each page.
 ```sql
 select pageurl, 
