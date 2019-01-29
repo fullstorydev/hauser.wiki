@@ -42,7 +42,7 @@ order by "session length (minutes)" desc
 ![image](https://user-images.githubusercontent.com/45576380/50705875-295ad400-102a-11e9-9e5a-a79b9159b26a.png)
 
 ## Sessions per user
-Grouping on `userid` and counting `distinct sessionid` will provide the number of sessions for each user.
+Grouping on `userid` and counting `distinct sessionid` will provide the number of sessions for each user. you can use this to discover your most active users.
 ```sql
 select userid as "user id", 
 useremail as "email", 
