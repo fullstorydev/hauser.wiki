@@ -51,5 +51,4 @@ from fsexport
 group by userid, useremail
 order by "sessions per user" desc
 ```
-![image](https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png | width=100)
-<img src="https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png" width=100px />
+<img src="https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png" width=100% />
