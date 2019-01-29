@@ -55,12 +55,13 @@ order by "sessions per user" desc
 
 ## Sessions per page
 ```sql
-	select pageurl, 
-	count(distinct userid) as "unique users", 
-	count(sessionid) as "total sessions",
-	"total sessions"/"unique users" as "avg sessions per user"
-	from fsexport 
-	group by pageurl
-	order by "avg sessions per user" desc
+select pageurl, 
+count(distinct userid) as "unique users", 
+count(sessionid) as "total sessions",
+"total sessions"/"unique users" as "avg sessions per user"
+from fsexport 
+group by pageurl
+order by "avg sessions per user" desc
+
 ```
 ![image](https://user-images.githubusercontent.com/45576380/51939928-9f124f80-23de-11e9-9b75-945a24adcdd6.png)
