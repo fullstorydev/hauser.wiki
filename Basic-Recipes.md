@@ -3,6 +3,8 @@ Keep two things in mind when analyzing your Data Export data:
 1. Rows are individual events created during sessions
 2. Individual sessions can be found by grouping on a compound key of `sessionid` + `userid`
 
+More information about how FullStory defines sessions can be found [here](https://help.fullstory.com/using/133790-what-defines-a-session-in-fullstory).
+
 All SQL examples are written in Postgres SQL.
 
 ## Individual session count
