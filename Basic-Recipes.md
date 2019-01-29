@@ -46,12 +46,13 @@ Grouping on `userid` and counting `distinct sessionid` will provide the number o
 ```sql
 select userid as "user id", 
 useremail as "email", 
-count(distinct sessionid) as "sessions per user"
+count(distinct sessionid) as "sessions per user",
+count(sessionid) as "total events"
 from fsexport 
 group by userid, useremail
 order by "sessions per user" desc
 ```
-<img src="https://user-images.githubusercontent.com/45576380/51939094-a59fc780-23dc-11e9-88a0-b578f14a3e78.png" width=75% />
+<img src="https://user-images.githubusercontent.com/45576380/51942995-68403780-23e6-11e9-8b62-355dff824d8f.png" width=75% />
 
 ## Top pages
 You can discover the top pages visited by your users by grouping on `pageurl` and then calculating the average sessions per user for each page.
