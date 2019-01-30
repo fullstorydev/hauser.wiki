@@ -1,5 +1,7 @@
 ## Conversion drop-off
-This example also demonstrates how you can construct FullStory session replay URLs. You can find your org id by going to the JavaScript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';`
+You can find individual sessions where users completed one action in a conversion funnel, but not a subsequent action. In this example, we're finding users who clicked a "Checkout" button but not a "Purchase" button on an ecommerce site.
+
+This example also demonstrates how you can construct FullStory session replay URLs. You can find `your org id` by going to the JavaScript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';`
 
 ```sql
 select fs1.eventtargettext as "checkout event",
