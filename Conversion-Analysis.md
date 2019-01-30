@@ -1,3 +1,10 @@
+Keep two things in mind when analyzing your Data Export data:
+
+Rows are individual events created during sessions
+Individual sessions can be found by grouping on a compound key of sessionid + userid
+More information about how FullStory defines sessions can be found here.
+
+All SQL examples are written in Postgres SQL.
 ## Conversion drop-off
 You can find individual sessions where users completed one action in a conversion funnel, but not a subsequent action. In this example, we're finding users who clicked a "Checkout" button but not a "Purchase" button on an ecommerce site.
 
