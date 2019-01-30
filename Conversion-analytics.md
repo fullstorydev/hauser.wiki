@@ -12,3 +12,4 @@ where eventtargettext = 'Purchase') fs2
 on fs1.userid = fs2.userid and fs1.sessionid = fs2.sessionid
 where "checkout event" = 'Checkout' and "purchase event" is null
 ```
+![image](https://user-images.githubusercontent.com/45576380/52014689-34c8e000-24ae-11e9-91f9-ff98966bf385.png)
