@@ -1,5 +1,5 @@
 ## Conversion drop-off
-```
+```sql
 select fs1.eventtargettext as "checkout event",
 fs2.eventtargettext as "purchase event",
 fs1.useremail as "email",
