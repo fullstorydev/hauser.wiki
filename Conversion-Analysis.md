@@ -1,7 +1,8 @@
 Keep two things in mind when analyzing your Data Export data:
 
-Rows are individual events created during sessions
-Individual sessions can be found by grouping on a compound key of sessionid + userid
+1. Rows are individual events created during sessions
+2. Individual sessions can be found by grouping on a compound key of sessionid + userid
+
 More information about how FullStory defines sessions can be found here.
 
 All SQL examples are written in Postgres SQL.
