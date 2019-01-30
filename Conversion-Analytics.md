@@ -1,4 +1,6 @@
 ## Conversion drop-off
+This example also demonstrates how you can construct FullStory session replay URLs. You can find your org id by going to the JavaScript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';`
+
 ```sql
 select fs1.eventtargettext as "checkout event",
 fs2.eventtargettext as "purchase event",
