@@ -27,7 +27,7 @@ where "checkout event" = 'Checkout' and "purchase event" is null
 ![image](https://user-images.githubusercontent.com/45576380/52014689-34c8e000-24ae-11e9-91f9-ff98966bf385.png)
 
 ## Conversion time
-You can discover the length of time between two events in a conversion funnel and watch the session replays for each conversion.
+You can discover the length of time between two events in a conversion funnel and watch the session replays for each conversion. In this example, we've found how long it takes users to click on a "Purchase" button after clicking on a "Checkout" button on an ecommerce site.
 ```sql
 select
 trunc(extract(second from (Max(fs2.eventstart) - Min(fs1.eventstart)))/60, 2) as "conversion time (minutes)",
