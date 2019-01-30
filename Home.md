@@ -1,7 +1,7 @@
 ## SQL recipes for analyzing FullStory Data Export data
 
 * [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
-* [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analytics)
+* [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
 
 ## Further reading
 
