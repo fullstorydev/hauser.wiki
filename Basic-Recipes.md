@@ -59,7 +59,7 @@ order by "sessions per user" desc
 ## Top pages
 You can discover the top pages visited by your users by grouping on `pageurl` and then calculating the average sessions per user for each page.
 ```sql
-select pageurl, 
+select pageurl as "page", 
 count(distinct userid) as "unique users", 
 count(sessionid) as "total sessions",
 "total sessions"/"unique users" as "avg sessions per user"
