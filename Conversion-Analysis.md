@@ -11,7 +11,7 @@ You can find individual sessions where users completed one action in a conversio
 
 This example also demonstrates how you can construct FullStory session replay URLs. You can find `your org id` by going to the JavaScript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';`
 
-### Sessions where users Checked-out but did not purchase
+### Sessions where users checked-out but did not purchase
 
 ```sql
 select fs1.eventtargettext as "checkout event",
@@ -30,6 +30,7 @@ where "checkout event" = 'Checkout' and "purchase event" is null
 
 ## Conversion time
 You can discover the length of time between two events in a conversion funnel and watch the session replays for each conversion. In this example, we've found how long it takes users to click on a "Purchase" button after clicking on a "Checkout" button on an ecommerce site.
+### Amount of time between checkout and purchase
 ```sql
 select
 trunc(extract(second from (Max(fs2.eventstart) - Min(fs1.eventstart)))/60, 2) as "conversion time (minutes)",
