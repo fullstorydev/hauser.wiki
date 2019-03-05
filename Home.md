@@ -2,6 +2,7 @@
 
 * [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
 * [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
+* [Top Pages & Top Users](https://github.com/fullstorydev/hauser/wiki/Top-Pages-&-Top-Users)
 
 ## Further reading
 
