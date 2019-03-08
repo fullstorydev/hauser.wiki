@@ -1,8 +1,8 @@
 ## SQL recipes for analyzing FullStory Data Export data
 
-* [01 - Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
-* [02 - Top Pages & Top Users](https://github.com/fullstorydev/hauser/wiki/Top-Pages-&-Top-Users)
-* [03 - Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
+* [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
+* [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
+* [Top Pages & Top Users](https://github.com/fullstorydev/hauser/wiki/Top-Pages-&-Top-Users)
 
 ## Further reading
 
