@@ -22,7 +22,7 @@ order by "avg sessions per user" desc
 ![image](https://user-images.githubusercontent.com/45576380/51939928-9f124f80-23de-11e9-9b75-945a24adcdd6.png)
 
 ## Top users
-Grouping on `userid` and counting `distinct sessionid` will provide the number of sessions for each user. You can use this to discover your most active users. Users that have been identified with [FS.indentify()](https://help.fullstory.com/develop-js/identify) will have email addresses.
+Grouping on `userid` and counting `distinct sessionid` will provide the number of sessions for each user. You can use this to discover your most active users. Users that have been identified with [FS.indentify()](https://help.fullstory.com/develop-js/identify) can have email addresses.
 ```sql
 select userid as "user id", 
 useremail as "email", 
