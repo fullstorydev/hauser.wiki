@@ -6,6 +6,6 @@
 
 ## Further reading
 
-* Data Export data dictionary: https://help.fullstory.com/technical-questions/data-export
+* The Data Export data dictionary can be found on our API docs site: https://developer.fullstory.com/get-data-export
 * Integrating Data Export with your data warehouse: https://www.fullstory.com/resources/data-export-walkthrough/
 
