@@ -3,6 +3,7 @@
 * [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
 * [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
 * [Top Pages & Top Users](https://github.com/fullstorydev/hauser/wiki/Top-Pages-&-Top-Users)
+* [Single Page App Navigation Timings](https://github.com/fullstorydev/hauser/wiki/Single-Page-App-Navigation-Timings)
 
 ## Further reading
 
