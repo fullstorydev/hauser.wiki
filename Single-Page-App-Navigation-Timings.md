@@ -1,4 +1,4 @@
-In the FullStory exported data, a `PageId` refers to all activity that occurred for a single page load.
+In the Fullstory exported data, a `PageId` refers to all activity that occurred for a single page load.
 This concept of a "page" also applies to each of the `Page-` fields in the export.
 
 However, if your site is a Single Page App (SPA), then there will likely be multiple "navigate" events within a single page load.
