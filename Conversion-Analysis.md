@@ -3,13 +3,13 @@ Keep two things in mind when analyzing your Data Export data:
 1. Rows are individual events created during sessions
 2. Individual sessions can be found by grouping on a compound key of sessionid + userid
 
-More information about how FullStory defines sessions can be found [here](https://help.fullstory.com/using/133790-what-defines-a-session-in-fullstory).
+More information about how Fullstory defines sessions can be found [here](https://help.fullstory.com/using/133790-what-defines-a-session-in-fullstory).
 
 All SQL examples are written in Postgres SQL.
 ## Conversion drop-off
 You can find individual sessions where users completed one action in a conversion funnel, but not a subsequent action. In this example, we're finding users who clicked a "Checkout" button but not a "Purchase" button on an ecommerce site.
 
-This example also demonstrates how you can construct FullStory session replay URLs. You can find `your org id` by going to the JavaScript snippet on the settings page in the FullStory application: `window['_fs_org'] = 'your org id';`
+This example also demonstrates how you can construct Fullstory session replay URLs. You can find `your org id` by going to the JavaScript snippet on the settings page in the Fullstory application: `window['_fs_org'] = 'your org id';`
 
 ### Sessions where users checked-out but did not purchase
 
