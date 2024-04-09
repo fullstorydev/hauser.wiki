@@ -1,4 +1,4 @@
-## SQL recipes for analyzing FullStory Data Export data
+## SQL recipes for analyzing Fullstory Data Export data
 
 * [Basic Recipes](https://github.com/fullstorydev/hauser/wiki/Basic-Recipes)
 * [Conversion Analysis](https://github.com/fullstorydev/hauser/wiki/Conversion-Analysis)
